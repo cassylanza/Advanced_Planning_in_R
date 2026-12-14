@@ -1,5 +1,5 @@
 # Advanced Planning Methods - Coding in R
-This repository catalogs R coursework from CP-6025/ Advanced Planning Methods, a graduate-level city planning course at Georgia Tech.
+This repository catalogs graduate-level R coursework.
 
 ## Overview
 There are 9 lab materials folders, containing code and data for following along with in-class walkthroughs and independent practice questions.
